@@ -34,7 +34,7 @@
       "pmtiles": "https://dep-public-data.s3.us-west-2.amazonaws.com/dep_ls_coastlines/dep_ls_coastlines_0.9.1.pmtiles"
     },
     "buildings": {
-      "pmtiles": "https://dep-public-staging.s3.us-west-2.amazonaws.com/dep_osm_buildings/dep_buildings_0-1-1.pmtiles"
+      "pmtiles": "https://dep-public-prod.s3.us-west-2.amazonaws.com/dep_overture_buildings/dep_overture_buildings_2026-12-16.0.pmtiles"
     },
     "dashboard-hotspot-stats": {
       "pmtiles": "https://dep-public-prod.s3.us-west-2.amazonaws.com/dep_ls_coastlines/dashboard_stats/0.9.1/contiguous_hotspots.pmtiles"
