@@ -1,8 +1,8 @@
 {
   "options": {
-    "formatQuality": {
-      "jpeg": 80,
-      "webp": 90
+    "formatOptions": {
+      "jpeg": { "quality": 80 },
+      "webp": { "quality": 90 }
     },
     "maxScaleFactor": 3,
     "maxSize": 2048,
@@ -17,13 +17,13 @@
   },
   "styles": {
     "coastlines": {
-      "style": "styles.json"
+      "style": "https://dep-public-data.s3.us-west-2.amazonaws.com/dep_ls_coastlines/dep_ls_coastlines_0.9.1_style.json"
     },
     "coastlines_rates_of_change": {
-      "style": "roc_style.json"
+      "style": "https://dep-public-data.s3.us-west-2.amazonaws.com/dep_ls_coastlines/dep_ls_coastlines_0.9.1_rates_of_change_style.json"
     },
     "coastlines_annual": {
-      "style": "shorelines_annual_style.json"
+      "style": "https://dep-public-data.s3.us-west-2.amazonaws.com/dep_ls_coastlines/dep_ls_coastlines_0.9.1_shorelines_annual_style.json"
     },
     "buildings": {
       "style": "buildings_style.json"
@@ -31,13 +31,13 @@
   },
   "data": {
     "coastlines": {
-      "pmtiles": "https://dep-public-staging.s3.us-west-2.amazonaws.com/dep_ls_coastlines/processed/0.8.4dev4/dep_ls_coastlines_0.8.4dev4.pmtiles"
+      "pmtiles": "https://dep-public-data.s3.us-west-2.amazonaws.com/dep_ls_coastlines/dep_ls_coastlines_0.9.1.pmtiles"
     },
     "buildings": {
       "pmtiles": "https://dep-public-staging.s3.us-west-2.amazonaws.com/dep_osm_buildings/dep_buildings_0-1-1.pmtiles"
     },
     "dashboard-hotspot-stats": {
-      "pmtiles": "https://dep-public-staging.s3.us-west-2.amazonaws.com/dep_ls_coastlines/dashboard_stats/0-0-8/contiguous_hotspots.pmtiles"
+      "pmtiles": "https://dep-public-prod.s3.us-west-2.amazonaws.com/dep_ls_coastlines/dashboard_stats/0.9.1/contiguous_hotspots.pmtiles"
     }
   }
 }
