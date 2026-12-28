@@ -1,12 +1,6 @@
 services:
   tileserver:
-    image: maptiler/tileserver-gl
-    volumes:
-      - ./config.json:/data/config.json
-      - ./styles.json:/data/styles.json
-      - ./shorelines_annual_style.json:/data/shorelines_annual_style.json
-      - ./roc_style.json:/data/roc_style.json
-      - ./buildings_style.json:/data/buildings_style.json
+    build: .
     ports:
       - 8080:8080
     command:
