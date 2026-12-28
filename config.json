@@ -17,13 +17,13 @@
   },
   "styles": {
     "coastlines": {
-      "style": "https://dep-public-data.s3.us-west-2.amazonaws.com/dep_ls_coastlines/dep_ls_coastlines_0.9.1_style.json"
+      "style": "coastlines_style.json"
     },
     "coastlines_rates_of_change": {
-      "style": "https://dep-public-data.s3.us-west-2.amazonaws.com/dep_ls_coastlines/dep_ls_coastlines_0.9.1_rates_of_change_style.json"
+      "style": "coastlines_rates_of_change_style.json"
     },
     "coastlines_annual": {
-      "style": "https://dep-public-data.s3.us-west-2.amazonaws.com/dep_ls_coastlines/dep_ls_coastlines_0.9.1_shorelines_annual_style.json"
+      "style": "coastlines_shorelines_annual_style.json"
     },
     "buildings": {
       "style": "buildings_style.json"

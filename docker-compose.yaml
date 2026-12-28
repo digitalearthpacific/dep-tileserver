@@ -1,9 +1,6 @@
 services:
   tileserver:
-    image: maptiler/tileserver-gl:v5.8.0
-    volumes:
-      - ./config.json:/data/config.json
-      - ./buildings_style.json:/data/buildings_style.json
+    build: .
     ports:
       - 8080:8080
     command:
